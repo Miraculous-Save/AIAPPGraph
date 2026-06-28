@@ -1,0 +1,13 @@
+{
+  "app_name": "xiaohongshu",
+  "app_package": "com.xingin.xhs",
+  "platform": "HarmonyOS",
+  "dataset_version": "1.0",
+  "crawler_version": "sample-crawler-0.1",
+  "screen_width": 1080,
+  "screen_height": 2400,
+  "pages_dir": "pages",
+  "layouts_dir": "layouts",
+  "screenshots_dir": "screenshots",
+  "edges_path": "edges/edges.jsonl"
+}

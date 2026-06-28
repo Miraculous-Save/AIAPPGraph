@@ -1,0 +1,19 @@
+{
+  "edge_id": "edge_home_to_publish_001",
+  "from_page_instance_id": "page_home_001",
+  "to_page_instance_id": "page_publish_001",
+  "action": {
+    "type": "tap",
+    "control_locator": {
+      "text": "+",
+      "bounds": [0.46, 0.9, 0.54, 0.98],
+      "resource_id": null,
+      "class_name": "Button",
+      "index_path": [4, 2]
+    }
+  },
+  "evidence": {
+    "source": "destination_page",
+    "notes": "从首页底部+按钮进入发布页"
+  }
+}

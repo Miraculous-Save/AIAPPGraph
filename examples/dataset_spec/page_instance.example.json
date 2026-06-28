@@ -1,0 +1,19 @@
+{
+  "page_instance_id": "page_home_001",
+  "crawl_session_id": "session_20260628_001",
+  "depth": 0,
+  "timestamp": "2026-06-28T10:00:00Z",
+  "raw_page_hint": "home_feed",
+  "layout_file": "page_home_001.xml",
+  "screenshot_files": [
+    "page_home_001__1.png"
+  ],
+  "source_action_id": null,
+  "metadata": {
+    "title": "首页",
+    "tags": ["home", "feed"],
+    "extra": {
+      "note": "小红书首页示例"
+    }
+  }
+}
